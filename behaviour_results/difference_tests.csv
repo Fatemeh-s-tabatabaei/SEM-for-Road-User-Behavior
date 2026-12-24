@@ -1,7 +1,7 @@
 "mode","comparison","chisq_diff","df_diff","p"
-"Cyclist","base vs A",393.3,24,1.78e-68
-"Cyclist","A vs B",375.21,20,2.79e-67
-"Driver","base vs A",409.75,23,1.75e-72
-"Driver","A vs B",640.49,29,2.51e-116
-"Motorcyclist","base vs A",177.2,24,2.51e-25
-"Motorcyclist","A vs B",129.96,27,1.98e-15
+"Cyclist","base vs A",166.71,18,4.02e-26
+"Cyclist","A vs B",341.53,21,1.04e-59
+"Driver","base vs A",205.36,19,2.91e-33
+"Driver","A vs B",460.41,25,1.18e-81
+"Motorcyclist","base vs A",159.28,23,2.29e-22
+"Motorcyclist","A vs B",134.72,27,2.85e-16

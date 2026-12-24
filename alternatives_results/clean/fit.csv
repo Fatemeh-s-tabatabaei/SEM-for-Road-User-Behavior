@@ -1,33 +1,33 @@
 "group","model","converged","admissible","n_used","chisq.scaled","df.scaled","pvalue.scaled","cfi.scaled","tli.scaled","rmsea.scaled","srmr","warnings"
-"Cyclist","five_factor",TRUE,TRUE,249,1312.8161,367,0,0.8722,0.8587,0.1019,0.0949,""
-"Cyclist","merge_PBC_HAB",TRUE,TRUE,249,1327.3626,371,0,0.8708,0.8586,0.102,0.0957,""
-"Cyclist","merge_core",TRUE,TRUE,249,1345.2794,374,0,0.8688,0.8576,0.1023,0.0966,""
-"Cyclist","second_order",TRUE,TRUE,249,1301.7891,371,0,0.8743,0.8624,0.1006,0.0951,""
-"Cyclist","behaviour_res",TRUE,TRUE,249,904.9178,308,0,0.9194,0.8937,0.0884,0.076,""
-"Cyclist","second_order_res",TRUE,TRUE,249,898.61,312,0,0.9208,0.8969,0.0871,0.0762,""
-"Pedestrian","five_factor",TRUE,TRUE,378,922.4895,265,0,0.9275,0.9179,0.0811,0.0674,""
-"Pedestrian","merge_PBC_HAB",TRUE,TRUE,378,966.7615,269,0,0.9231,0.9142,0.0829,0.0692,""
-"Pedestrian","merge_core",TRUE,TRUE,378,1040.1418,272,0,0.9153,0.9066,0.0865,0.0727,""
-"Pedestrian","second_order",TRUE,TRUE,378,907.8307,269,0,0.9296,0.9215,0.0794,0.0681,""
-"Pedestrian","behaviour_res",TRUE,TRUE,378,780.1565,235,0,0.9399,0.9233,0.0784,0.0633,""
-"Pedestrian","second_order_res",TRUE,TRUE,378,770.1336,239,0,0.9414,0.9265,0.0768,0.0638,""
-"Driver","five_factor",TRUE,TRUE,393,1300.3161,340,0,0.9064,0.8959,0.0849,0.0868,""
-"Driver","merge_PBC_HAB",TRUE,TRUE,393,1430.2242,344,0,0.8941,0.8836,0.0898,0.0906,""
-"Driver","merge_core",TRUE,TRUE,393,1500.7076,347,0,0.8875,0.8774,0.0921,0.0924,""
-"Driver","second_order",TRUE,TRUE,393,1265.2455,344,0,0.9102,0.9013,0.0827,0.0871,""
-"Driver","behaviour_res",TRUE,TRUE,393,1017.1173,289,0,0.929,0.9071,0.0802,0.0778,""
-"Driver","second_order_res",TRUE,TRUE,393,999.4076,293,0,0.9311,0.9111,0.0784,0.0783,""
-"Motorcyclist","five_factor",TRUE,TRUE,204,816.5611,367,0,0.9543,0.9494,0.0777,0.0848,""
-"Motorcyclist","merge_PBC_HAB",TRUE,TRUE,204,844.2718,371,0,0.9519,0.9473,0.0793,0.0872,""
-"Motorcyclist","merge_core",TRUE,TRUE,204,905.0967,374,0,0.946,0.9414,0.0836,0.092,""
-"Motorcyclist","second_order",TRUE,TRUE,204,810.2048,371,0,0.9553,0.9511,0.0764,0.0867,""
-"Motorcyclist","behaviour_res",TRUE,TRUE,204,661.9623,308,0,0.964,0.9525,0.0752,0.0753,"lavaan->lav_model_vcov():  
+"Cyclist","five_factor",TRUE,TRUE,249,478.6785,146,0,0.9339,0.9225,0.0959,0.0732,""
+"Cyclist","merge_PBC_HAB",TRUE,TRUE,249,498.9398,149,0,0.9304,0.9202,0.0973,0.0745,""
+"Cyclist","merge_core",TRUE,TRUE,249,527.8389,151,0,0.9251,0.9152,0.1003,0.0767,""
+"Cyclist","second_order",TRUE,TRUE,249,485.6895,148,0,0.9329,0.9224,0.0959,0.0742,""
+"Cyclist","behaviour_res",TRUE,TRUE,249,293.5655,109,0,0.9633,0.9424,0.0826,0.0565,""
+"Cyclist","second_order_res",TRUE,TRUE,249,296.0936,111,0,0.9632,0.9433,0.082,0.0569,""
+"Pedestrian","five_factor",TRUE,TRUE,378,506.2552,146,0,0.947,0.938,0.0809,0.0529,""
+"Pedestrian","merge_PBC_HAB",TRUE,TRUE,378,560.1961,149,0,0.9396,0.9306,0.0856,0.0561,""
+"Pedestrian","merge_core",TRUE,TRUE,378,661.9102,151,0,0.9249,0.915,0.0947,0.0635,""
+"Pedestrian","second_order",TRUE,TRUE,378,494.3197,148,0,0.9491,0.9412,0.0788,0.0541,""
+"Pedestrian","behaviour_res",TRUE,TRUE,378,325.134,117,0,0.9694,0.9553,0.0687,0.0436,""
+"Pedestrian","second_order_res",TRUE,TRUE,378,325.8125,119,0,0.9696,0.9563,0.0679,0.0448,""
+"Driver","five_factor",TRUE,TRUE,393,600.8251,146,0,0.9289,0.9167,0.0891,0.0696,""
+"Driver","merge_PBC_HAB",TRUE,TRUE,393,643.5905,149,0,0.9227,0.9113,0.092,0.0722,""
+"Driver","merge_core",TRUE,TRUE,393,644.6715,151,0,0.9228,0.9126,0.0913,0.0734,""
+"Driver","second_order",TRUE,TRUE,393,589.7179,148,0,0.9309,0.9202,0.0873,0.0701,""
+"Driver","behaviour_res",TRUE,TRUE,393,355.5283,114,0,0.9622,0.9434,0.0735,0.0519,""
+"Driver","second_order_res",TRUE,TRUE,393,356.3214,116,0,0.9624,0.9446,0.0727,0.0527,""
+"Motorcyclist","five_factor",TRUE,TRUE,204,541.9862,224,0,0.9621,0.9572,0.0836,0.074,""
+"Motorcyclist","merge_PBC_HAB",TRUE,TRUE,204,577.0832,227,0,0.9583,0.9535,0.0872,0.078,""
+"Motorcyclist","merge_core",TRUE,TRUE,204,664.4256,229,0,0.9481,0.9427,0.0968,0.0857,""
+"Motorcyclist","second_order",TRUE,TRUE,204,555.337,226,0,0.9607,0.9561,0.0847,0.0771,""
+"Motorcyclist","behaviour_res",TRUE,TRUE,204,394.4333,173,0,0.9736,0.9614,0.0794,0.06,"lavaan->lav_model_vcov():  
    The variance-covariance matrix of the estimated parameters (vcov) does not 
-   appear to be positive definite! The smallest eigenvalue (= -3.001212e-17) 
+   appear to be positive definite! The smallest eigenvalue (= -2.092778e-17) 
    is smaller than zero. This may be a symptom that the model is not 
    identified."
-"Motorcyclist","second_order_res",TRUE,TRUE,204,654.6537,312,0,0.9651,0.9546,0.0736,0.077,"lavaan->lav_model_vcov():  
+"Motorcyclist","second_order_res",TRUE,TRUE,204,400.8838,175,0,0.9731,0.9611,0.0797,0.0623,"lavaan->lav_model_vcov():  
    The variance-covariance matrix of the estimated parameters (vcov) does not 
-   appear to be positive definite! The smallest eigenvalue (= -1.052964e-13) 
+   appear to be positive definite! The smallest eigenvalue (= -5.712818e-14) 
    is smaller than zero. This may be a symptom that the model is not 
    identified."

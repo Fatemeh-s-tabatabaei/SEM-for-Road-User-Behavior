@@ -1,0 +1,14 @@
+"group","outcome","r2"
+"Cyclist","INT",0.633
+"Cyclist","PA",0.64
+"Cyclist","RBF",0.361
+"Pedestrian","INT",0.57
+"Pedestrian","PA",0.376
+"Pedestrian","RBF",0.185
+"Driver","INT",0.339
+"Driver","PA",0.493
+"Driver","RBF",0.434
+"Driver","NBV",0.203
+"Motorcyclist","INT",0.586
+"Motorcyclist","PA",0.512
+"Motorcyclist","RBF",0.41

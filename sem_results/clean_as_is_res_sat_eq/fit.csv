@@ -1,0 +1,17 @@
+"group","model","converged","admissible","n_used","chisq.scaled","df.scaled","pvalue.scaled","cfi.scaled","tli.scaled","rmsea.scaled","srmr","warnings"
+"Cyclist","clean_as_is_res_sat_eq",TRUE,TRUE,248,1811.5615,1277,0,0.9408,0.9337,0.0412,0.0766,"lavaan->lav_model_vcov():  
+   The variance-covariance matrix of the estimated parameters (vcov) does not 
+   appear to be positive definite! The smallest eigenvalue (= -3.824226e-14) 
+   is smaller than zero. This may be a symptom that the model is not 
+   identified."
+"Pedestrian","clean_as_is_res_sat_eq",TRUE,TRUE,378,1512.2556,874,0,0.9481,0.9412,0.044,0.0583,""
+"Driver","clean_as_is_res_sat_eq",TRUE,TRUE,370,2182.4986,1604,0,0.9548,0.9501,0.0313,0.0671,"lavaan->lav_model_vcov():  
+   The variance-covariance matrix of the estimated parameters (vcov) does not 
+   appear to be positive definite! The smallest eigenvalue (= -4.225064e-15) 
+   is smaller than zero. This may be a symptom that the model is not 
+   identified."
+"Motorcyclist","clean_as_is_res_sat_eq",TRUE,TRUE,200,2327.9018,1841,0,0.9628,0.9593,0.0365,0.0882,"lavaan->lav_model_vcov():  
+   The variance-covariance matrix of the estimated parameters (vcov) does not 
+   appear to be positive definite! The smallest eigenvalue (= -1.676539e-14) 
+   is smaller than zero. This may be a symptom that the model is not 
+   identified."

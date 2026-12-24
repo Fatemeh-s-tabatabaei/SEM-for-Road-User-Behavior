@@ -82,7 +82,7 @@ Items are tied to specific behaviours (alertness, speed, phone use, helmet/seatb
     Straightlinecheck.py   how strict is the straight-lining filter?
     Pruningcandidates.py   rule-based item-drop proposals
       │                    → Screening/pruning_candidates.csv, drop_items_PROPOSED.csv
-      ▼   (approve drops by copying rows to Model Test/drop_items.csv)
+      ▼   (approve drops by copying rows to Screening/drop_items_CONFIRMED.csv)
  4. CFA.R                  measurement model per scale, block, and full set
     Discriminant.R         are the factors statistically distinct?
     Alternatives.R         competing measurement structures (M0–M6)
@@ -97,22 +97,23 @@ Items are tied to specific behaviours (alertness, speed, phone use, helmet/seatb
 .
 ├── Data_Preparation.py          Step 1: respondent-level cleaning and flags
 ├── Item_Preparation.py          Step 2: item recoding and category merging
+├── CFA.R                        Step 3a: measurement model per scale, block, and full set
+├── Behavior_Factor_CFA.R        Step 3b: behaviour-specific CFA
+├── behaviour_map.csv            Item → behaviour mapping
+├── DescribeSample.py            Sample characteristics table (reads CleaningResults/)
 ├── ItemPrep/                    <Group>_items_ready.csv (inputs to all R scripts)
 ├── Screening/                   Item-rest screening and pruning output
 │   ├── Correlations.py
 │   ├── Pruningcandidates.py
+│   ├── drop_items_CONFIRMED.csv Approved item drops (group,item,reason)
 │   └── ...
 ├── Model Test/
 │   ├── Common.R                 Shared settings and helpers (sourced by all R scripts)
-│   ├── CFA.R
 │   ├── Discriminant.R
 │   ├── Alternatives.R
-│   ├── Behavior_Factor_CFA.R
 │   ├── SEM.R
-│   ├── Straightlinecheck.py
-│   ├── behaviour_map.csv        Item → behaviour mapping
-│   └── drop_items.csv           Approved item drops (group,item)
-├── cfa_results*/                CFA output
+│   └── Straightlinecheck.py
+├── cfa_results/                 CFA output
 ├── discriminant_results/        Discriminant-validity output
 ├── alternatives_results/        Model-comparison output
 └── sem_results/                 Structural-model output
@@ -144,15 +145,15 @@ python "Model Test/Straightlinecheck.py"   # optional: pick a threshold for sl_m
 python "Model Test/Pruningcandidates.py"   # propose drops; does NOT apply them
 ```
 
-Review `Screening/pruning_candidates.csv`. Every proposal needs a content check: an item that is statistically weak but essential to the construct's meaning should stay. Approve drops by copying rows into `Model Test/drop_items.csv` (columns: `group,item`).
+Review `Screening/pruning_candidates.csv`. Every proposal needs a content check: an item that is statistically weak but essential to the construct's meaning should stay. Approve drops by copying rows into `Screening/drop_items_CONFIRMED.csv` (columns: `group,item`).
 
 **3. Fit and evaluate the measurement model**
 
 ```bash
-Rscript "Model Test/CFA.R"
+Rscript CFA.R
 Rscript "Model Test/Discriminant.R"
 Rscript "Model Test/Alternatives.R"
-Rscript "Model Test/Behavior_Factor_CFA.R"
+Rscript Behavior_Factor_CFA.R
 ```
 
 **4. Fit the structural model**
@@ -178,7 +179,7 @@ Shared settings live in `Model Test/Common.R` and use "set only if not already s
 | `sample_def` | `"clean"` | `all`, `no_dups`, `clean` (no dups, no straight-liners), `adults`, `clean_adults` |
 | `sl_max_blocks` | `NA` | Also drop respondents who straight-lined this many item blocks or more (sensitivity runs) |
 | `include_reversed` | `TRUE` | Use reverse-coded `_r` items as indicators |
-| `drop_file` | `Model Test/drop_items.csv` | Approved item drops |
+| `drop_file` | `Screening/drop_items_CONFIRMED.csv` | Approved item drops |
 | `missing_method` | `"listwise"` | Missing-data handling |
 | `min_items` | `3` | Minimum items per factor |
 

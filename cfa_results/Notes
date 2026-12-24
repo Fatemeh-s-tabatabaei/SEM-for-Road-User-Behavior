@@ -8,13 +8,22 @@
 1. Scales are reliable, but RBF and PENF are weak (AVE below .50) in all four groups.
 2. ATT, PBC and HAB overlap strongly in every group (correlations .81 to .93). The confirmed drops did not fix this; for drivers it got worse (.81 to .91).
 3. Cyclists: the confirmed drops barely improve fit.
-4. Pedestrians: M1 fits worse than M0 because reversed items (sn4_r, sn5_r, sa6_r, pa6_r) entered the model.
-5. Drivers: sn4_r is still in the model and does not fit.
-6. Motorcyclists: M1 is the same as M0, because the only drop (sn4_r) is not in M0. Item sn5 cross-loads badly.
+4. Pedestrians: M1 fits worse than M0 because reversed items (sn4_r, sn5_r) entered the model. sa6 and pa6 do not need reversal (they already ask about acceptability of a risky behaviour, consistent with all other SA/PA items). Both are dropped for R1 weak loadings due to content mismatch (night-visibility behaviour does not cohere with the other risky behaviours in this group).
+5. Drivers: sn4_r is confirmed dropped.
+6. Motorcyclists: M1 is the same as M0, because the only drop (sn4_r) is not in M0. sn5 cross-loads severely on HAB and PBC and is also confirmed dropped.
+
+## Item drop decisions — COMPLETE
+
+All items in `drop_items_PROPOSED.csv` have been reviewed and committed to `drop_items_CONFIRMED.csv`.
+Key additions beyond the initial four pedestrian drops:
+
+- **Cyclist** (8 drops): att3, pbc2, rbf1, rbf2 (R1/R2 statistical); sn4_r (family norm); hab7, pbc7 (cross-load on ATT — helmet dimension); sn5 (cross-loads on HAB, persists in M2)
+- **Driver** (8 drops): att2, att6, hab5, pa3, pbc2, rbf1, sa7, sa9 (all R2 near-duplicates)
+- **Motorcyclist** (2 drops): sn4_r (family norm); sn5 (severe cross-loads on HAB and PBC, negative residual covariances with sn1–sn3)
+- **Pedestrian** (1 additional drop): rbf1 (R2 near-duplicate of rbf2)
 
 ## Still to do
 
-1. Remove the sa6 and pa6 reversal in `Item_Preparation.py` and drop both items.
-2. Decide on pedestrian sn4_r and sn5_r, and driver sn4_r.
-3. Decide on the cross-loading items (cyclist sn5, pbc7, hab7; motorcyclist sn5).
-4. Re-run `CFA.R`, then the other scripts.
+1. Re-run `CFA.R` and inspect new fit statistics and loadings.
+2. Re-run Discriminant, Alternatives, Behavior_Factor_CFA, and SEM in order.
+3. Address SEM admissibility: try `parallel_sa_pa = FALSE` for the vcov warning; try `lv_bounds = TRUE` for Motorcyclist H8 β > 1.

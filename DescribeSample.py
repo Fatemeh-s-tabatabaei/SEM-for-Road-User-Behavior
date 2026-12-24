@@ -113,7 +113,7 @@ def main(data_dir, out_dir):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--data_dir", default="cleaned")
+    ap.add_argument("--data_dir", default="CleaningResults")
     ap.add_argument("--out_dir", default="sample")
     a = ap.parse_args()
     main(a.data_dir, a.out_dir)

@@ -28,15 +28,14 @@ source("Model Test/Common.R")
 
 set_default("measurement",    "second_order")
 set_default("behaviour_res",  TRUE)
-set_default("parallel_sa_pa", TRUE)
+set_default("parallel_sa_pa", FALSE)
 set_default("diagnose",       FALSE)
 set_default("core_facets",    c("ATT", "PBC", "HAB"))
 # saturate = TRUE: every outcome (INT, RBF, NBV and the mediator PA) is also
 # regressed on all other predictors in the model, as control paths labelled
 # C_<outcome>_<predictor>. The hypotheses are then tested holding the other
 # predictors constant, and no relationship is forced to zero just because no
-# hypothesis names it. Core facets (ATT, PBC, HAB) act through CORE only,
-# except where a hypothesis names one (H9).
+# hypothesis names it. Core facets (ATT, PBC, HAB) act through CORE only.
 set_default("saturate",  TRUE)
 # lv_bounds = TRUE keeps latent (residual) variances positive (lavaan bounds =
 # "pos.var"). Use it only for a Heywood case whose CI includes admissible
@@ -59,19 +58,19 @@ set_default("hypotheses", c(
   H14 = "INT ~ PRISK",   # perceived risk of the behaviours -> stronger intention (+)
   # risky behaviour (past month)
   H8  = "RBF ~ CORE",    # (+)
-  H9  = "RBF ~ HAB",     # habit beyond CORE (+)
+  # H9 (RBF ~ HAB direct) removed: HAB is a facet of CORE, so including both
+  # CORE and HAB in the RBF equation double-counts HAB variance (VIF 5.6-7.8).
+  # The full CORE -> RBF effect is reported via H8.
   H10 = "RBF ~ SN",      # (+)
   H11 = "RBF ~ PA",      # (+)
   H12 = "RBF ~ PENF",    # (-)
   H13 = "NBV ~ PA"       # drivers only (+)
 ))
 set_default("indirect",    c(H5 = "H3*H4"))
-# Total effect of CORE on RBF: its direct path (H8) plus the route through the
-# HAB facet (CORE -> HAB loading x H9). lc_<facet> are the CORE loadings.
-set_default("totals",      c(H8_total = "H8 + lc_HAB*H9"))
-# Joint Wald tests: are these paths together different from zero? Use them
-# when collinear predictors make the single paths unstable.
-set_default("joint_tests", list(H8_H9 = c("H8", "H9"), H8_H9_H10 = c("H8", "H9", "H10")))
+# H8_total removed with H9. H8 (CORE -> RBF) is now the sole direct path.
+set_default("totals",      character(0))
+# Joint Wald test: H8 + H10 together (CORE and SN on RBF).
+set_default("joint_tests", list(H8_H10 = c("H8", "H10")))
 set_default("outcome_cov", c("INT ~~ RBF", "INT ~~ NBV", "RBF ~~ NBV"))
 # PENF and CAUSE items ask about cyclists and drivers (police checks; causes of
 # crashes "while driving or cycling") in every form, so they do not describe

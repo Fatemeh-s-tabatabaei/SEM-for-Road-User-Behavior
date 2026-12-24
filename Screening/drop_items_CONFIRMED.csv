@@ -1,5 +1,25 @@
 group,item,reason
 pedestrian,hab5,R1 weak (loading 0.29); behaviour mostly not a deliberate safety choice
-pedestrian,pa6,wrong reversal; R1 weak (loading 0.29)
-pedestrian,sa6,wrong reversal; R1 weak (loading 0.08)
+pedestrian,pa6,R1 weak (loading 0.29); content mismatch — night visibility behaviour does not cohere with the other risky behaviours in this group
+pedestrian,sa6,R1 weak (loading 0.08); content mismatch — night visibility behaviour does not cohere with the other risky behaviours in this group
 pedestrian,sn4_r,R1 weak (loading 0.02); friends' clothing is not a deliberate safety choice
+pedestrian,rbf1,R2 near-duplicate of rbf2 (sepc=.49; loadings .37/.41); loading below threshold (.37); rbf2 (phone behaviour) retained
+cyclist,att3,R2 near-duplicate of att2 (sepc=.54; loadings .76/.71); att2 retained
+cyclist,pbc2,R2 near-duplicate of pbc3 (sepc=.77; loadings .81/.84); pbc3 retained (more behaviour-specific; higher loading)
+cyclist,rbf1,R1 weak (loading 0.10); helmet gear choice does not cohere with active riding behaviours (speed alertness phone); protective-equipment dimension excluded from model — see Results
+cyclist,rbf2,R1 weak (loading 0.38); same content domain as rbf1 (helmet/passenger gear choice); excluded with rbf1
+cyclist,sn4_r,R1 weak (loading ~0); family compliance norm fails to load in all groups; peer-norm items (sn1–sn3) retained
+cyclist,hab7,Cross-loads on ATT (sepc=1.3–1.7; MI=42–55); helmet habit item is essentially an attitude item already represented by att4; excluded with the helmet dimension
+cyclist,pbc7,Cross-loads on ATT (sepc=1.0–1.05; MI=40–42); near-identical content to att4 ("helmet unnecessary"); excluded with the helmet dimension
+cyclist,sn5,Cross-loads on HAB (sepc≈1.0 in M2; MI=47–51); persists after behaviour residuals; item functions as a HAB indicator rather than SN; sn1–sn3 retained (3 items)
+driver,att2,R2 near-duplicate of att3 (sepc=.58; loadings .75/.82); att3 retained (higher loading)
+driver,att6,R2 near-duplicate of att5 (sepc=.85; loadings .77/.72); att5 retained (higher loading)
+driver,hab5,R2 near-duplicate of hab6 (sepc=1.31; loadings .87/.91); hab6 retained (higher loading; sepc>1 is severe)
+driver,pa3,R2 near-duplicate of pa2 (sepc=.82; loadings .73/.72); pa2 retained (residential speed threshold; more policy-sensitive)
+driver,pbc2,R2 near-duplicate of pbc3 (sepc=.90; loadings .83/.89); pbc3 retained (higher loading)
+driver,rbf1,R2 near-duplicate of rbf2 (sepc=.67; loadings .54/.63); rbf2 retained (higher loading)
+driver,sa7,R2 near-duplicate of sa6 (sepc=1.23; loadings .94/.94); sa6 retained (talking-on-phone while driving; established norm framing)
+driver,sa9,R2 near-duplicate of sa8 (sepc=1.25; loadings .94/.91); sa8 retained (higher loading; illegal parking zones)
+driver,sn4_r,R1 weak (loading 0.27 in M1); family compliance norm fails to load in all groups; SN retains sn1–sn3 (3 items minimum)
+motorcyclist,sn4_r,R1 weak (loading ~0); family compliance norm fails to load in all groups; peer-norm items retained
+motorcyclist,sn5,Cross-loads severely on HAB (sepc=1.29–1.60; MI=110–134) and PBC (sepc>1.07; MI=102–125); negative residual covariances with sn1–sn3 (sepc up to −2.19) indicate item does not function as SN indicator in this group; sn1–sn3 retained
